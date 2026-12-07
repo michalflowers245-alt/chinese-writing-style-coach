@@ -1,4 +1,4 @@
-# Xixi Voice Skill
+# 中文个人写作风格 Skill（Xixi Voice）
 
 A personal writing skill designed to preserve Xixi's voice:
 
@@ -187,7 +187,10 @@ See:
 - `living-system/intake-template.md`
 - `living-system/update-checklist.md`
 
-## License
+## Status, Privacy, and License
 
-No license has been added yet.
-If you want to open this for reuse, choose a license intentionally later.
+This is a reusable writing framework, not a guarantee that every draft will match a particular person. The repository contains personal writing samples and third-party reference material; their rights are not transferred by the MIT License. Review [LICENSE-SCOPE.md](LICENSE-SCOPE.md) before reusing any corpus or reference file, and do not add private drafts or unauthorized third-party material.
+
+The repository itself does not run a service or collect prompts. Text submitted to an AI assistant is handled under that assistant's own settings. Report reproducible issues through [GitHub Issues](https://github.com/michalflowers245-alt/personal-writing-voice-skill/issues). See [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md) for maintenance details.
+
+The MIT license covers the original Skill framework only; personal samples and third-party material are outside its scope. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
