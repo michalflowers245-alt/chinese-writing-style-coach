@@ -1,6 +1,6 @@
-# 中文个人写作风格 Skill（Xixi Voice）
+# 中文写作风格教练 Skill
 
-A personal writing skill designed to preserve Xixi's voice:
+A writing skill that applies an author-provided style to topics, drafts, and finished content:
 
 - clear judgment
 - strong structure
@@ -13,11 +13,11 @@ It is a voice system for producing content that sounds like a specific person wi
 
 ## What This Skill Does
 
-This repository helps turn raw topics, drafts, and ideas into content that sounds recognizably like Xixi.
+This repository helps turn raw topics, drafts, and ideas into content that follows the author's provided writing style.
 
 It is built for tasks like:
 
-- rewriting copy into Xixi's voice
+- rewriting copy into the author's voice
 - sharpening titles and openings
 - diagnosing whether a topic fits the account
 - turning flat questions into structural questions
@@ -50,7 +50,7 @@ This voice is trying to:
 
 ## Best-Fit Topics
 
-This skill is strongest when used on topics like:
+This skill is strongest when applied to topics such as:
 
 - young people's现实困境
 - college, education, class, and effort
@@ -62,7 +62,7 @@ This skill is strongest when used on topics like:
 ## Repository Structure
 
 ```text
-xixi-voice-skill/
+personal-writing-voice-skill/
 ├─ SKILL.md
 ├─ README.md
 ├─ agents/
@@ -113,7 +113,7 @@ Place the folder where your skill runtime can load it, then trigger it with prom
 You can also use this repository manually:
 
 1. Read `SKILL.md` for the core system.
-2. Read `references/identity.md` to understand who Xixi is.
+2. Read `references/identity.md` to understand who the author is.
 3. Read `references/writing-engine.md` before shaping a topic.
 4. Read `references/language-patterns.md`, `references/sentence-bank.md`, `references/voice-corpus.md`, and `references/transformations.md` when writing.
 5. Use `references/before-after-pack.md` when rewriting weak drafts.
@@ -164,7 +164,7 @@ Current version:
 
 This repository can still be improved by adding:
 
-- more real Xixi source sentences
+- more authentic sample sentences from the author
 - more before/after rewrite pairs
 - platform-specific variants for short video, Xiaohongshu, and articles
 
@@ -189,3 +189,7 @@ The MIT license covers the original Skill framework only; personal samples and t
 ## Public material update — 2026-12-08
 
 The current `main` branch removes two third-party author-specific reference files because their redistribution permission was not documented. The user-authored writing framework and sample system remain. Personal samples are not covered by MIT; do not add private drafts or client material. Git history is preserved, so earlier commits may still contain the removed references. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
+
+## Maintainer rights confirmation
+
+On 2026-12-09, the maintainer confirmed that the personal writing samples and reference materials currently included here are original or authorized for public redistribution. They are not licensed under MIT by this statement. The two removed author-specific reference files remain excluded from `main`; see [LICENSE-SCOPE.md](LICENSE-SCOPE.md).

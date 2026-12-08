@@ -14,3 +14,8 @@ The Git history records the full source evolution. This file tracks user-facing 
 - Replaced machine-specific Windows links with repository-relative links and updated the writing workflow to use authorized materials.
 - Preserved the author's topic-selection framework and sample index while adding publication and privacy checks.
 - Preserved Git history; earlier commits may still contain the removed reference files.
+
+## 2026-12-09
+
+- Renamed the Skill display name to `chinese-writing-style-coach` and changed the README title to describe its function; repository slug remains descriptive and unchanged.
+- Recorded the maintainer’s confirmation about current sample/reference redistribution rights in README and LICENSE-SCOPE. No samples or reference files were changed or restored.
