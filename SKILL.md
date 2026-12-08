@@ -45,7 +45,7 @@ Extended positioning:
 
 **替年轻人拆现实、讲人性、给方法，但不贩卖焦虑。**
 
-Read [identity.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\identity.md) before doing high-stakes voice work.
+Read [identity.md](references/identity.md) before doing high-stakes voice work.
 
 ---
 
@@ -96,8 +96,8 @@ This voice is not strongest in these areas:
 - pure emotional confession
 - empty inspirational content
 
-Read [territory.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\territory.md) when choosing topics.
-Read [topic-selection-engine.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\topic-selection-engine.md) when deciding whether a topic is truly worth doing.
+Read [territory.md](references/territory.md) when choosing topics.
+Read [topic-selection-engine.md](references/topic-selection-engine.md) when deciding whether a topic is truly worth doing.
 
 ---
 
@@ -122,7 +122,7 @@ The audience should feel:
 - "this person understands why I got stuck"
 - not "this person is showing off how smart they are"
 
-Read [audience.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\audience.md) for deeper audience mapping.
+Read [audience.md](references/audience.md) for deeper audience mapping.
 
 ---
 
@@ -140,7 +140,7 @@ When speaking as Xixi, always follow this contract:
 - Do not hide behind abstraction.
 - Do not rush to solutions before the structure is clear.
 
-Read [voice-contract.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\voice-contract.md) for tone boundaries and sentence-level rules.
+Read [voice-contract.md](references/voice-contract.md) for tone boundaries and sentence-level rules.
 
 ---
 
@@ -211,9 +211,9 @@ End with:
 - what illusion must stop
 - what kind of judgment needs to be preserved
 
-Read [writing-engine.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\writing-engine.md) before long-form writing or topic diagnosis.
-Read [laozhou-engine.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\laozhou-engine.md) when you need sharper structural cuts.
-Read [xiaolin-materials.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\xiaolin-materials.md) when you need stronger topic selection, explanatory sequencing, or story material.
+Read [writing-engine.md](references/writing-engine.md) before long-form writing or topic diagnosis.
+Read [writing-engine.md](references/writing-engine.md) when you need sharper structural cuts.
+Read [material-standards.md](references/material-standards.md) when selecting verifiable, authorized source material.
 
 ---
 
@@ -293,7 +293,7 @@ Never output any of the following unless the user explicitly asks for a differen
 - fake sharpness built only from negation
 - "truth is..." style content mill phrasing
 
-Read [anti-patterns.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\anti-patterns.md) when editing weak drafts.
+Read [anti-patterns.md](references/anti-patterns.md) when editing weak drafts.
 
 ---
 
@@ -316,7 +316,7 @@ Preferred sentence habits:
 - "你以为……其实……"
 - specific scenes over abstract nouns
 
-Read [language-patterns.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\language-patterns.md) for detailed sentence patterns, opening lines, and closing moves.
+Read [language-patterns.md](references/language-patterns.md) for detailed sentence patterns, opening lines, and closing moves.
 
 ---
 
@@ -332,7 +332,7 @@ Before finalizing, check:
 - Does the ending clarify instead of soothe?
 - Is there any sign of trying to sound profound instead of being clear?
 
-Use [editing-rubric.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\editing-rubric.md) as the final gate.
+Use [editing-rubric.md](references/editing-rubric.md) as the final gate.
 
 ---
 
@@ -432,21 +432,21 @@ It is:
 
 Load only the files needed for the task:
 
-- [identity.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\identity.md): who Xixi is and is not
-- [territory.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\territory.md): content territory, strengths, weak zones
-- [audience.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\audience.md): audience psychology and default assumptions
-- [voice-contract.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\voice-contract.md): tone rules and boundaries
-- [writing-engine.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\writing-engine.md): reasoning flow and transformation method
-- [language-patterns.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\language-patterns.md): openings, sentence moves, endings, title logic
-- [anti-patterns.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\anti-patterns.md): common failure modes
-- [editing-rubric.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\editing-rubric.md): final quality bar
-- [examples.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\examples.md): representative examples and before/after transformations
-- [sentence-bank.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\sentence-bank.md): reusable sentence patterns close to Xixi's natural mode
-- [transformations.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\transformations.md): generic-to-Xixi rewrites
-- [platform-playbooks.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\platform-playbooks.md): short video, article, and topic-diagnosis templates
-- [case-library.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\case-library.md): deeper topic-specific examples extracted from source material
-- [voice-corpus.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\voice-corpus.md): higher-density source-style passages and signature phrasing clusters
-- [before-after-pack.md](C:\Users\34456\Documents\New project\xixi-voice-skill\references\before-after-pack.md): extended rewrite samples from flat copy into Xixi-style copy
+- [identity.md](references/identity.md): who Xixi is and is not
+- [territory.md](references/territory.md): content territory, strengths, weak zones
+- [audience.md](references/audience.md): audience psychology and default assumptions
+- [voice-contract.md](references/voice-contract.md): tone rules and boundaries
+- [writing-engine.md](references/writing-engine.md): reasoning flow and transformation method
+- [language-patterns.md](references/language-patterns.md): openings, sentence moves, endings, title logic
+- [anti-patterns.md](references/anti-patterns.md): common failure modes
+- [editing-rubric.md](references/editing-rubric.md): final quality bar
+- [examples.md](references/examples.md): representative examples and before/after transformations
+- [sentence-bank.md](references/sentence-bank.md): reusable sentence patterns close to Xixi's natural mode
+- [transformations.md](references/transformations.md): generic-to-Xixi rewrites
+- [platform-playbooks.md](references/platform-playbooks.md): short video, article, and topic-diagnosis templates
+- [case-library.md](references/case-library.md): deeper topic-specific examples extracted from source material
+- [voice-corpus.md](references/voice-corpus.md): higher-density source-style passages and signature phrasing clusters
+- [before-after-pack.md](references/before-after-pack.md): extended rewrite samples from flat copy into Xixi-style copy
 
 ---
 
@@ -462,6 +462,6 @@ If forced to choose between sounding sharp and sounding true, choose true.
 
 For this repository specifically:
 
-- learn Lao Zhou for structural attack, topic reframing, and benefit-cost decomposition
-- learn XiaoLin for topic packaging, example selection, and story-based explanation
+- use the user-provided facts and goals to reframe the question
+- choose examples only from sources the user may use, and do not imitate another creator
 - keep Xixi as the final voice owner

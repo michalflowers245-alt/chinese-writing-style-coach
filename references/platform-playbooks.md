@@ -30,8 +30,8 @@ Best for:
 
 ### Source Rule
 
-- use Lao Zhou logic to rewrite the question
-- use XiaoLin logic to choose the case, story, or explanatory sequence
+- use a structure-first edit to rewrite the question
+- choose a concrete example from a source the author may use
 - use Xixi voice to land the emotional and moral pressure
 
 ### Recommended Rhythm

@@ -1,4 +1,4 @@
 version: 1
-display_name: Xixi Voice
-short_description: 用清醒、强结构、讲人话的方式复现 Xixi 的个人表达，而不是输出泛用文案。
-default_prompt: 用 xixi-voice 的方式处理这个任务。先判断这件事真正的问题是什么，再把原题改写成结构问题，回到普通年轻人的现实处境，最后给一个清醒但不贩卖焦虑的落点。不要像任何别的博主，只保留刀法，不复制脸。
+display_name: Personal Writing Voice
+short_description: 保留作者自己的表达偏好，清楚组织事实、结构和语气，不复制第三方作者的句子。
+default_prompt: 按作者本人提供或授权的样本归纳表达偏好。先确认目标、读者和事实边界，再调整结构、句子与平台形式。保留原意，不编造细节，不模仿第三方作者，不保存私人草稿。

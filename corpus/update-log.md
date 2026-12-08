@@ -18,3 +18,8 @@ This file records how the repository evolves over time.
 - Why:
 - Source sample:
 ```
+
+
+## Public maintenance rule
+
+Log changes to the reusable framework, not private details or unpublished source excerpts.

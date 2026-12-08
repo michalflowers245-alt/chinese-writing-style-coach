@@ -1,39 +1,28 @@
 # Update Checklist
 
-Use this checklist whenever feeding a new piece back into the repository.
+## Quality gate
 
-## Quality Gate
+- Is the sample stronger or more instructive than a generic draft?
+- Is there a repeatable structure or reasoning move, not just a striking line?
+- Is the evidence accurate and the claim appropriately bounded?
+- Is the sample representative, or could this be a one-off success?
 
-- Is this piece clearly stronger than a generic assistant output?
-- Does it sound recognizably like Xixi?
-- Is there real structure, not just emotion or style?
-- Is the ending strong enough to preserve?
-- Is at least one line worth reusing as a pattern?
+## Rights and privacy
 
-If fewer than 4 answers are yes, do not ingest it yet.
+- Is the author known and the right to use the sample documented?
+- Has the author intentionally approved public publication of any verbatim text?
+- Does the material include private conversations, personal identifiers, or client/student details?
+- Can the lesson be preserved as an abstract rule without copying source text?
 
-## Extraction Checklist
+## Extraction and placement
 
-- Did I extract the best opening line?
-- Did I extract the rewritten question?
-- Did I extract any new title pattern?
-- Did I extract the return-to-reader move?
-- Did I extract the closing pressure line?
-- Did I note whether Lao Zhou's knife improved the structure?
-- Did I note whether XiaoLin-style material improved the explanation?
+- Did I extract framing, explanation order, sentence patterns, transitions, or endings?
+- Should it update `case-library.md`, `before-after-pack.md`, `sentence-bank.md`, `voice-corpus.md`, or `platform-playbooks.md`?
+- Did I preserve the author's voice instead of imitating a third party?
+- Did I record what changed and why in `corpus/update-log.md` and `CHANGELOG.md`?
 
-## Placement Checklist
+## Final check
 
-- Should this become a case in `case-library.md`?
-- Should this become a pair in `before-after-pack.md`?
-- Should this add lines to `sentence-bank.md`?
-- Should this enrich `voice-corpus.md`?
-- Should this adjust a format in `platform-playbooks.md`?
-- Should this refine `laozhou-engine.md`?
-- Should this refine `xiaolin-materials.md`?
-
-## Final Check
-
-- Did I avoid dumping too much raw text?
-- Did I preserve the new pattern instead of just archiving a whole draft?
-- Did I log the change in `corpus/update-log.md`?
+- Are links valid and attribution clear?
+- Is the content within the stated license scope?
+- If rights or privacy are unclear, did I leave the sample out of the public branch?

@@ -23,3 +23,8 @@ This file indexes future real samples that are strong enough to influence the sk
 - Why it matters: establishes a strong Xixi-style approach to education topics by replacing the shallow "值不值" debate with a structural question about what college actually buys
 - Best line: 大学很多时候给你的，不是胜利，而是上桌资格。
 - Suggested updates: case-library, sentence-bank, voice-corpus
+
+
+## Publication boundary
+
+This index is public. Add only author-owned or explicitly authorized samples that the author has decided to publish. Keep private drafts and raw source material outside this repository.

@@ -1,65 +1,34 @@
-# Intake Template
+# Sample Intake Template
 
-Use this template whenever a new real piece deserves to be fed back into the repository.
+Use this template for a candidate sample. Keep private drafts local and do not commit this filled form if it includes private or identifying details.
 
-```md
-# Sample Intake
-
-## Basic Info
+## Basic information
 
 - Date:
 - Topic:
-- Format: short video / article / Xiaohongshu / topic diagnosis / rewrite / other
-- Working title:
+- Format:
+- Intended reader:
+- Author / permission status:
+- Is publication intentional and authorized? (yes / no / verify)
 
-## Why This Piece Is Worth Keeping
+## Why it is worth reviewing
 
-- {What is strong about it?}
-- {What does it do better than older material?}
-- {Which part feels most recognizably Xixi?}
+- What works especially well?
+- What does it clarify better than earlier material?
+- Which parts reflect the author's own voice?
+- What should not be generalized from this sample?
 
-## Best Lines
+## Patterns to extract
 
-- {line 1}
-- {line 2}
-- {line 3}
+- Opening or framing move:
+- Explanation or evidence sequence:
+- Useful transition:
+- Closing move:
+- Platform-specific adaptation:
 
-## Structural Moves Worth Extracting
+## Update decision
 
-- {opening move}
-- {reframing move}
-- {ordinary person return}
-- {closing move}
-
-## Source Influence
-
-- Lao Zhou knife used where:
-- XiaoLin material/story method used where:
-- What still did not feel enough like Xixi:
-
-## Where It Should Update The Repo
-
-- sentence-bank
-- voice-corpus
-- before-after-pack
-- case-library
-- platform-playbooks
-- laozhou-engine
-- xiaolin-materials
-- other:
-
-## Notes
-
-- {What should not be overgeneralized from this sample?}
-```
-
-Short version:
-
-```md
-- Date:
-- Topic:
-- Why keep it:
-- Best line:
-- Best move:
-- Update file:
-```
+- Reference file(s) to update:
+- Can the lesson be captured as an abstract rule without quoting the sample?
+- Does the sample contain personal, client, student, or third-party information?
+- Change log entry:

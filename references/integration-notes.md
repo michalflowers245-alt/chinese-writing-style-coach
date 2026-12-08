@@ -1,49 +1,19 @@
 # Integration Notes
 
-This file explains the intended merge:
+This file explains how to combine analysis, evidence, and the author's own voice without copying another creator.
 
-- Lao Zhou for sharper structural thinking
-- XiaoLin for stronger material and story architecture
-- Xixi for final voice, judgment, and landing
+## Working sequence
 
-## Formula
+1. **Sharpen the question.** Identify the claim, conflict, or surface question; rewrite it into a question that can be answered.
+2. **Choose support.** Use facts, examples, and sources the author has the right to use. Prefer primary sources and explain uncertainty.
+3. **Write in the author's voice.** Keep the author's own judgment, audience, and tone. Do not imitate a named creator or reuse characteristic wording.
 
-The working merge should feel like:
+## Balance checks
 
-**老周负责下刀，小Lin负责选料，熙熙负责说人话、落到普通人的命运上。**
+- If analysis is overused, the piece can become abstract or contemptuous. Return to the reader's actual decision and constraints.
+- If examples dominate, the piece can become a collection of anecdotes. Explain the mechanism and evidence behind each example.
+- If voice dominates, the piece can sound forceful without being supported. Recheck claims, counter-explanations, and limits.
 
-## Failure Modes
+## Success signal
 
-### If Lao Zhou is overused
-
-The piece becomes:
-
-- too heavy
-- too grand
-- too contempt-driven
-- less like Xixi
-
-### If XiaoLin is overused
-
-The piece becomes:
-
-- too smooth
-- too explainer-like
-- too neutral
-- less morally serious
-
-### If Xixi is underused
-
-The piece becomes:
-
-- structurally decent
-- materially fine
-- but emotionally generic
-
-## Success Signal
-
-When the merge works, the audience should feel:
-
-- the topic got sharper
-- the story got easier to follow
-- the final judgment still belongs to Xixi
+The topic becomes clearer, the evidence is easier to follow, and the final judgment remains the author's own.

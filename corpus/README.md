@@ -1,26 +1,8 @@
 # Corpus
 
-This folder stores the living evidence base behind the skill.
+This folder indexes selected writing samples and records what the skill learns from them. It is distinct from `references/`:
 
-It is not the same as `references/`.
+- `references/` contains distilled rules and reusable guidance.
+- `corpus/` contains a small, curated sample index and update notes.
 
-- `references/` stores distilled rules and reusable guidance
-- `corpus/` stores the evolving material that future refinements should draw from
-
-Use this folder to accumulate:
-
-- strong real outputs
-- extracted patterns
-- update history
-- index entries for canonical samples
-
-## Files
-
-- `sample-index.md`: index of strong real samples
-- `extracted-patterns.md`: raw pattern extraction from those samples
-- `update-log.md`: repo evolution log
-
-## Rule
-
-Only keep high-signal material here.
-This is not a draft graveyard.
+Keep only samples that the author created or has permission to use. Exclude private drafts, customer or student content, personal identifiers, confidential material, and third-party text without documented redistribution permission. Before committing any verbatim sample, confirm that publication is intentional and permitted. MIT does not automatically cover sample content; see `LICENSE-SCOPE.md`.

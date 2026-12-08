@@ -10,7 +10,6 @@ Xixi is strongest on **thinking-heavy topics** that can be lifted from a surface
 This principle is visible in:
 
 - the user's own source material
-- Lao Zhou's strongest topic patterns
 - the account direction already established for Xixi
 
 ## What Counts As A Good Xixi Topic
@@ -117,9 +116,9 @@ Avoid topics that are:
 - so broad they collapse into macro performance
 - impossible to land back on ordinary people's predicament
 
-## Relation To Lao Zhou
+## Relation To Structure-First Analysis
 
-Lao Zhou provides an important topic lesson:
+A useful topic-analysis principle is:
 
 The public question is often not the real question.
 

@@ -83,7 +83,6 @@ xixi-voice-skill/
    ├─ examples.md
    ├─ identity.md
    ├─ integration-notes.md
-   ├─ laozhou-engine.md
    ├─ language-patterns.md
    ├─ case-library.md
    ├─ before-after-pack.md
@@ -92,7 +91,6 @@ xixi-voice-skill/
    ├─ territory.md
    ├─ transformations.md
    ├─ platform-playbooks.md
-   ├─ xiaolin-materials.md
    ├─ voice-corpus.md
    ├─ voice-contract.md
    └─ writing-engine.md
@@ -119,8 +117,8 @@ You can also use this repository manually:
 3. Read `references/writing-engine.md` before shaping a topic.
 4. Read `references/language-patterns.md`, `references/sentence-bank.md`, `references/voice-corpus.md`, and `references/transformations.md` when writing.
 5. Use `references/before-after-pack.md` when rewriting weak drafts.
-6. Use `references/laozhou-engine.md` to sharpen structural cuts.
-7. Use `references/xiaolin-materials.md` to improve topic material and storytelling.
+6. Use `references/writing-engine.md` to sharpen structural cuts.
+7. Use `references/material-standards.md` to select verifiable and authorized source material.
 8. Use `references/topic-selection-engine.md` when topic choice itself is the problem.
 9. Use `references/platform-playbooks.md` for format-specific output.
 10. Use `references/editing-rubric.md` before finalizing.
@@ -172,14 +170,7 @@ This repository can still be improved by adding:
 
 ## Living System
 
-This repository is now structured as a living voice system, not a static prompt dump.
-
-That means future real copy can be fed back into the repo in a repeatable way:
-
-1. save strong real outputs into `corpus/`
-2. extract recurring voice patterns
-3. update sentence banks, case libraries, and rewrite packs
-4. log what changed and why
+This repository is structured as a living voice system, not a static prompt dump. Update the reusable rules from samples the author owns or is authorized to use. Keep private drafts and client material local; do not commit raw material by default. See `living-system/` for the review checklist.
 
 See:
 
@@ -189,12 +180,12 @@ See:
 
 ## Status, Privacy, and License
 
-This is a reusable writing framework, not a guarantee that every draft will match a particular person. The repository contains personal writing samples and third-party reference material; their rights are not transferred by the MIT License. Review [LICENSE-SCOPE.md](LICENSE-SCOPE.md) before reusing any corpus or reference file, and do not add private drafts or unauthorized third-party material.
+This is a reusable writing framework, not a guarantee that every draft will match a particular person. The repository contains personal writing samples; they are not transferred by the MIT License. The current public branch does not bundle the removed third-party author-specific references. Review [LICENSE-SCOPE.md](LICENSE-SCOPE.md) and do not add private drafts or unauthorized third-party material.
 
 The repository itself does not run a service or collect prompts. Text submitted to an AI assistant is handled under that assistant's own settings. Report reproducible issues through [GitHub Issues](https://github.com/michalflowers245-alt/personal-writing-voice-skill/issues). See [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md) for maintenance details.
 
 The MIT license covers the original Skill framework only; personal samples and third-party material are outside its scope. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
 
-## Rights review — 2026-12-08
+## Public material update — 2026-12-08
 
-The current public tree includes `corpus/` samples and third-party reference files, including `references/laozhou-engine.md` and `references/xiaolin-materials.md`. The repository does not document provenance and redistribution permission for each sample or reference, so those rights remain unverified and are outside the MIT license. These files remain downloadable from GitHub; this notice does not grant permission. Before reusing them, confirm that personal samples are owned or authorized for publication and that third-party references may be redistributed. If permission cannot be confirmed, remove or replace the affected files in a future public release. No corpus or reference file was changed in this review.
+The current `main` branch removes two third-party author-specific reference files because their redistribution permission was not documented. The user-authored writing framework and sample system remain. Personal samples are not covered by MIT; do not add private drafts or client material. Git history is preserved, so earlier commits may still contain the removed references. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
