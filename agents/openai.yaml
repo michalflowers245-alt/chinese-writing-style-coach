@@ -1,4 +1,4 @@
 version: 1
-display_name: Personal Writing Voice
+display_name: Chinese Writing Style Coach
 short_description: 保留作者自己的表达偏好，清楚组织事实、结构和语气，不复制第三方作者的句子。
 default_prompt: 按作者本人提供或授权的样本归纳表达偏好。先确认目标、读者和事实边界，再调整结构、句子与平台形式。保留原意，不编造细节，不模仿第三方作者，不保存私人草稿。
