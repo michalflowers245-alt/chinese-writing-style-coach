@@ -194,3 +194,7 @@ This is a reusable writing framework, not a guarantee that every draft will matc
 The repository itself does not run a service or collect prompts. Text submitted to an AI assistant is handled under that assistant's own settings. Report reproducible issues through [GitHub Issues](https://github.com/michalflowers245-alt/personal-writing-voice-skill/issues). See [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md) for maintenance details.
 
 The MIT license covers the original Skill framework only; personal samples and third-party material are outside its scope. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
+
+## Rights review — 2026-12-08
+
+The current public tree includes `corpus/` samples and third-party reference files, including `references/laozhou-engine.md` and `references/xiaolin-materials.md`. The repository does not document provenance and redistribution permission for each sample or reference, so those rights remain unverified and are outside the MIT license. These files remain downloadable from GitHub; this notice does not grant permission. Before reusing them, confirm that personal samples are owned or authorized for publication and that third-party references may be redistributed. If permission cannot be confirmed, remove or replace the affected files in a future public release. No corpus or reference file was changed in this review.
