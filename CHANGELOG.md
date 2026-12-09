@@ -17,5 +17,6 @@ The Git history records the full source evolution. This file tracks user-facing 
 
 ## 2026-12-09
 
-- Renamed the Skill display name to `chinese-writing-style-coach`, aligned the OpenAI manifest and README title to “Chinese Writing Style Coach”; repository slug remains descriptive and unchanged.
+- Renamed the GitHub repository to `chinese-writing-style-coach` so the public URL matches the Skill's function; updated repository links and README path examples.
+- Kept the Skill display name, OpenAI manifest, and README title aligned with “Chinese Writing Style Coach”.
 - Recorded the maintainer’s confirmation about current sample/reference redistribution rights in README and LICENSE-SCOPE. No samples or reference files were changed or restored.

@@ -62,7 +62,7 @@ This skill is strongest when applied to topics such as:
 ## Repository Structure
 
 ```text
-personal-writing-voice-skill/
+chinese-writing-style-coach/
 ├─ SKILL.md
 ├─ README.md
 ├─ agents/
@@ -182,7 +182,7 @@ See:
 
 This is a reusable writing framework, not a guarantee that every draft will match a particular person. The repository contains personal writing samples; they are not transferred by the MIT License. The current public branch does not bundle the removed third-party author-specific references. Review [LICENSE-SCOPE.md](LICENSE-SCOPE.md) and do not add private drafts or unauthorized third-party material.
 
-The repository itself does not run a service or collect prompts. Text submitted to an AI assistant is handled under that assistant's own settings. Report reproducible issues through [GitHub Issues](https://github.com/michalflowers245-alt/personal-writing-voice-skill/issues). See [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md) for maintenance details.
+The repository itself does not run a service or collect prompts. Text submitted to an AI assistant is handled under that assistant's own settings. Report reproducible issues through [GitHub Issues](https://github.com/michalflowers245-alt/chinese-writing-style-coach/issues). See [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md) for maintenance details.
 
 The MIT license covers the original Skill framework only; personal samples and third-party material are outside its scope. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
 
